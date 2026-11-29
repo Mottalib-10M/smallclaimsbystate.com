@@ -8,8 +8,8 @@ const path = route('contact', lang);
 const description = 'Write to Small Claims By State about a small claims limit, a filing fee or a court that changed. E-mail only: no legal advice, nothing passed on to a lawyer or a firm.';
 ---
 <PageLayout title="Contact Small Claims By State: report a limit that changed" description={description} lang={lang} noindex={true} jsonLd={[contactPageSchema({ name: 'Contact', description, path, lang })]} breadcrumbs={[{ label: 'Contact' }]} showAuthor={false}>
+  <h1 slot="bandeau" class="pb-6 pt-4 font-serif text-3xl font-bold md:text-4xl">Contact</h1>
   <article class="prose prose-slate max-w-none prose-headings:font-serif">
-    <h1>Contact</h1>
     <p>By e-mail: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>. There is no form and no phone line, and nothing you write is passed on to a lawyer, a law firm or anyone else.</p>
     <h2>What helps us most</h2>
     <ul>

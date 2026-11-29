@@ -32,11 +32,13 @@ const guides = PAGES.filter((p) => p.group === 'guides');
 const grid = [...STATES].sort((a, b) => a.name.localeCompare(b.name)).map((s) => ({ s, p: pageFor(s.slug) }));
 ---
 <PageLayout title={x.title} description={x.description} lang={lang} jsonLd={jsonLd} faqs={x.faqs} sources={sources} faqOuverte={0}>
+  <Fragment slot="bandeau">
   <header class="mb-3">
     <h1 class="font-serif text-[1.75rem] font-bold text-navy-900 max-sm:leading-tight sm:text-3xl md:text-4xl">{x.h1}</h1>
     <p class="mt-2 text-base text-navy-800 sm:text-lg" set:html={x.answer} />
   </header>
   <div id="calculator" data-outil data-chrome class="scroll-mt-20 [&_.rechner-mini]:mt-0"><MiniSim client:load kind="limit" title="Check your amount in your state" href={route('small-claims-court-limits', lang)} idPrefix="home" /></div>
+  </Fragment>
   <p class="mt-3 text-sm text-navy-600">Independent site, not a law firm or a court · limits read on {day(RETRIEVED)} · <a href={route('method', lang)} class="underline">How we read the laws</a> · <a href={route('about', lang)} class="underline">Who publishes this</a></p>
   <ul data-chrome class="my-6 grid gap-3 sm:grid-cols-3">
     {figures.map((f) => <li class="rounded-lg border border-navy-200 bg-white px-4 py-3"><p class="text-2xl font-bold text-navy-900">{f.v}</p><p class="text-sm text-navy-600">{f.l}</p></li>)}

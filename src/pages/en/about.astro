@@ -13,8 +13,8 @@ const description = 'Who publishes Small Claims By State in 2026, what it reads 
 const nFee = STATES.filter((s) => s.fee).length;
 ---
 <PageLayout title={title} description={description} lang={lang} jsonLd={[profilePageSchema({ path, lang }), breadcrumbSchema([{ name: 'Home', path: route('home', lang) }, { name: 'About', path }])]} breadcrumbs={[{ label: 'About' }]}>
+  <h1 slot="bandeau" class="pb-6 pt-4 font-serif text-3xl font-bold md:text-4xl">About Small Claims By State</h1>
   <article class="prose prose-slate max-w-none prose-headings:font-serif">
-    <h1>About Small Claims By State</h1>
     <p>{AUTHOR_DESC.en}</p>
     <h2>Why this site exists</h2>
     <p>Someone owed a deposit, a repair bill or a loan asks two plain questions before going to court: can I claim this amount in small claims where the other side lives, and what will it cost me to try. The pages that come up first in a search for those questions belong mostly to law firms and legal-forms sites. Many reuse one national list of limits that has not been checked against the statutes in years, and some ask for an e-mail address before they show a form.</p>
