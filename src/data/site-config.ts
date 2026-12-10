@@ -10,7 +10,8 @@ export const CURRENCY = 'USD';
 export const YEAR = 2026;
 /** Année de création du site — signal d'ancienneté (RECETTE §8.0). */
 export const SITE_FOUNDED = '2026';
-export const LAST_UPDATED = '2026-11-13';
+// Date tirée de git par scripts/date-maj.mjs (prebuild), MASTERFACTORY IV.8.2.
+export { date as LAST_UPDATED } from './date-maj.json';
 export const AUTHOR_NAME = 'Radif Partners';
 export const AUTHOR_ROLE: Record<string, string> = {"en": "Independent publisher of small claims court limits and filing fees, read state by state from statutes and court fee schedules"};
 export const AUTHOR_DESC: Record<string, string> = {"en": "Radif Partners reads the statute or court rule that sets the small claims limit in each of the 50 states and the District of Columbia, and the fee schedules that courts publish, then turns them into one answer: can this amount be claimed in small claims in this state, in which court, and what filing costs. Each figure carries the law it comes from and the day we read it. We are not a law firm, give no legal advice, sell no demand letter and ask for no contact details."};
